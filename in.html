@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer Slider // Futuristic Edition</title>
+    <link rel="stylesheet" href="in.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div id="animated-bg"></div>
+
+    <section id="welcome-screen" class="screen active">
+        <div class="form-container">
+            <img src="b2bgif.gif" alt="Futuristic Logo" class="poster-imgs" width="350px">
+            <h1>Timer Slider</h1>
+            <p class="subtitle">Enter your presentation link to begin transmission.</p>
+            <form id="setup-form">
+                <div class="input-group">
+                    <label for="ppt-url">Google Slides Embed URL</label>
+                    <input type="url" id="ppt-url" placeholder="https://docs.google.com/.../embed" required>
+                </div>
+                <div class="input-group">
+                    <label for="time-input">Set Mission Time (Minutes)</label>
+                    <input type="number" id="time-input" min="1" placeholder="e.g., 15" required>
+                </div>
+                <button type="submit" id="start-btn">Play Presentation</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="presentation-screen" class="screen">
+        <div id="slide-viewer">
+            </div>
+        <div id="timer-display">00:00</div>
+    </section>
+
+    <section id="end-screen" class="screen">
+        <div class="end-content">
+            <h1>Transmission Complete</h1>
+            <img src="b2bgif.gif" alt="Futuristic Poster" class="poster-img" width="250px">
+            <button id="restart-btn">Restart Mission</button>
+        </div>
+    </section>
+
+    <script src="in.js"></script>
+</body>
+</html>
